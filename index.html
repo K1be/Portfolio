@@ -8,135 +8,6 @@
     <!-- FontAwesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
-    <style>
-        /* Keep navbar items on one line inside your 3rem fixed header */
-        #header nav ul {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: nowrap;
-        }
-        #header nav ul li {
-            margin: 0 16px;
-        }
-
-        /* Projects Section matched to styles.css */
-        #projects {
-            padding: 5rem 4rem;
-            background: #080808;
-            color: #fff;
-        }
-        #projects .projects-wrapper {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        #projects .sub-title {
-            font-size: 2.5rem;
-            font-family: 'Roboto', sans-serif;
-            margin-bottom: 1.5rem;
-        }
-        .showcase-card {
-            background: #111111;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            border-radius: 12px;
-            padding: 2rem;
-        }
-        .showcase-header {
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-            padding-bottom: 1.25rem;
-            margin-bottom: 1.75rem;
-        }
-        .showcase-tag {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: #ababab;
-            display: block;
-            margin-bottom: 0.4rem;
-        }
-        .showcase-header h2 {
-            font-size: 1.65rem;
-            font-family: 'Roboto', sans-serif;
-            margin-bottom: 0.6rem;
-        }
-        .showcase-header p {
-            font-size: 0.98rem;
-            line-height: 1.6;
-            color: #d4d4d4;
-        }
-        .workflow-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-        .step-card {
-            background: #181818;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 10px;
-            padding: 1rem;
-            display: flex;
-            flex-direction: column;
-            gap: 0.7rem;
-        }
-        .step-card img {
-            width: 100%;
-            height: 190px;
-            object-fit: cover;
-            border-radius: 6px;
-            background: #080808;
-        }
-        .step-badge {
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #878787;
-        }
-        .step-card h3 {
-            font-size: 1.1rem;
-            color: #fff;
-        }
-        .step-card p {
-            font-size: 0.9rem;
-            line-height: 1.5;
-            color: #cccccc;
-        }
-        .report-link-wrap {
-            margin-top: 1.75rem;
-            padding-top: 1.25rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.12);
-        }
-        .doc-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 10px 18px;
-            border-radius: 6px;
-            background: #1f1f1f;
-            border: 1px solid rgba(255, 255, 255, 0.25);
-            color: #fff;
-            font-size: 0.92rem;
-            transition: background 0.2s ease, transform 0.2s ease;
-        }
-        .doc-btn:hover {
-            background: #333333;
-            transform: translateY(-2px);
-        }
-
-        @media (max-width: 768px) {
-            #projects {
-                padding: 4rem 1.5rem;
-            }
-            .header-text {
-                flex-direction: column;
-                padding: 2rem;
-                text-align: center;
-            }
-            .header-text p {
-                width: 100%;
-            }
-        }
-    </style>
 </head>
 <body>
     <div id="header">
@@ -162,81 +33,104 @@
         </div> 
     </div>
 
-    <!-- Projects & Internship Showcase -->
-    <div id="projects">
-        <div class="projects-wrapper">
+    <!-- Projects & Internship Editorial Section -->
+    <section id="projects">
+        <div class="editorial-wrapper">
             <h1 class="sub-title">Projects &amp; Experience</h1>
 
-            <!-- Featured Internship Showcase: Echelon CAE Services -->
-            <div class="showcase-card">
-                <div class="showcase-header">
-                    <span class="showcase-tag">Industrial Internship • Echelon CAE Services Pvt. Ltd. (May – June 2026)</span>
-                    <h2>Automotive CAE Pre-Processing &amp; Crash Analysis</h2>
-                    <p>Completed a 25-day industrial internship focused on Finite Element Analysis (FEA) workflows for automotive structures using <strong>ANSA</strong>, <strong>ABAQUS</strong>, <strong>LS-DYNA</strong>, and <strong>HyperMesh</strong>. Worked independently on CAD cleanup, mid-surface extraction, shell meshing, thickness assignment, assembly connections, and crash-test correlation[cite: 10, 14, 25].</p>
-                </div>
+            <article class="newspaper-article">
+                <!-- Newspaper Masthead / Headline -->
+                <header class="article-masthead">
+                    <div class="article-dateline">
+                        <span>Industrial Internship</span>
+                        <span>Echelon CAE Services Pvt. Ltd. • Pune</span>
+                        <span>May – June 2026</span>
+                    </div>
+                    <h2 class="article-headline">Automotive CAE Pre-Processing &amp; Crash Analysis</h2>
+                    <p class="article-lead">Completed a 25-day industrial internship focused on Finite Element Analysis (FEA) workflows for passenger vehicle structures using <strong>ANSA</strong>, <strong>ABAQUS</strong>, <strong>LS-DYNA</strong>, and <strong>HyperMesh</strong>—progressing from raw CAD geometry cleanup and mid-surface extraction to quad-dominant shell meshing, assembly connections, and crash-test correlation.</p>
+                </header>
 
-                <!-- Step-by-Step Visual Breakdown from Report -->
-                <div class="workflow-grid">
-
-                    <!-- Image 1: CAD Cleanup (Figure 2) -->
-                    <div class="step-card">
+                <!-- Story Block 1: Image Left, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-left">
                         <img src="fig2-cad-cleanup.jpg" alt="CAD Cleanup of B-Pillar Interior Trim Panel in ANSA">
-                        <span class="step-badge">Stage 1 • CAD Geometry Cleanup (Fig. 2)</span>
-                        <h3>B-Pillar Interior Trim Panel</h3>
-                        <p>Cleaned raw CAD geometry in ANSA for a right-hand B-Pillar interior trim panel—preserving repeating rib networks for rigidity and clip-mount tower structures prior to shell modeling[cite: 16, 37].</p>
-                    </div>
-
-                    <!-- Image 2: Mid-Surfacing (Figure 5) -->
-                    <div class="step-card">
-                        <img src="fig5-midsurface.jpg" alt="Mid-Surface Extraction in ANSA">
-                        <span class="step-badge">Stage 2 • Mid-Surface Extraction (Fig. 5)</span>
-                        <h3>Thin-Walled Shell Representation</h3>
-                        <p>Extracted accurate mid-surfaces across complex curved faces and locator towers so thin-walled automotive trim components could be represented efficiently as 2D shell elements[cite: 17, 18, 37].</p>
-                    </div>
-
-                    <!-- Image 3: Mesh Quality Optimization (Figure 15) -->
-                    <div class="step-card">
-                        <img src="fig15-mesh-quality.jpg" alt="Improved Quadrilateral Mesh Quality in ANSA">
-                        <span class="step-badge">Stage 3 • Mesh Optimization (Fig. 15)</span>
-                        <h3>Quad-Dominant Mesh Refinement</h3>
-                        <p>Refined node positioning and element connectivity around bolt holes and cutouts to minimize triangular elements (162 quads vs. 13 trias) and eliminate quality failures[cite: 19, 33, 38].</p>
-                    </div>
-
-                    <!-- Image 4: Thickness Assignment (Figure 10) -->
-                    <div class="step-card">
-                        <img src="fig10-thickness.jpg" alt="Color-Coded Thickness Assignment in ANSA">
-                        <span class="step-badge">Stage 4 • Property Definition (Fig. 10)</span>
-                        <h3>Variable Shell Thickness Assignment</h3>
-                        <p>Assigned and verified component thickness properties across varying cross-sections of the Center Air Vent Bezel (color-coded by PID thickness) to match physical part stiffness[cite: 21, 38].</p>
-                    </div>
-
-                    <!-- Image 5: Full SUV Door Assembly (Figure 12) -->
-                    <div class="step-card">
-                        <img src="fig12-suv-door.jpg" alt="Fully Meshed SUV Rear Door Assembly with Connections">
-                        <span class="step-badge">Stage 5 • Assembly &amp; Connections (Fig. 12)</span>
-                        <h3>SUV Rear Door Panel Assembly</h3>
-                        <p>Meshed a road-legal passenger SUV door assembly (97,182 shell elements) and defined structural connections between sub-components in ANSA for crashworthiness evaluation[cite: 22, 23, 38].</p>
-                    </div>
-
-                    <!-- Image 6: ABAQUS Bumper Simulation (Figure 13) -->
-                    <div class="step-card">
-                        <img src="fig13-abaqus-bumper.jpg" alt="ABAQUS Displacement Contour Simulation on Car Bumper">
-                        <span class="step-badge">Stage 6 • Structural Simulation (Fig. 13)</span>
-                        <h3>Rear Bumper Analysis on ABAQUS</h3>
-                        <p>Ran structural displacement analysis on a road-legal SUV rear bumper assembly in ABAQUS/Standard and correlated solver output graphs with physical Child Restraint System (CRS) crash tests[cite: 26, 31, 38].</p>
-                    </div>
-
+                        <figcaption>Fig. 1 — B-Pillar Interior Trim Panel CAD cleanup in ANSA.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 01 • CAD Geometry Cleanup</span>
+                    <h3>Preparing Complex Interior Trim Geometries</h3>
+                    <p>The pre-processing workflow began with inspecting and repairing raw automotive CAD models in ANSA to ensure watertight surfaces prior to shell modeling. Working on components such as the right-hand B-Pillar interior trim panel and center air vent bezel, topological inconsistencies, free edges, and duplicate faces were resolved while carefully preserving structural features.</p>
+                    <p>Particular attention was given to retaining the repeating rib networks that provide bending rigidity and the tower structures housing locator clips that anchor the trim firmly to the vehicle skeleton.</p>
                 </div>
 
-                <!-- Compact Button to Open Full Report in a New Tab -->
-                <div class="report-link-wrap">
+                <!-- Story Block 2: Image Right, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-right">
+                        <img src="fig5-midsurface.jpg" alt="Mid-Surface Extraction in ANSA">
+                        <figcaption>Fig. 2 — Mid-surface extraction across curved faces and locator towers.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 02 • Mid-Surface Extraction</span>
+                    <h3>Representing Thin-Walled Structures as 2D Shells</h3>
+                    <p>Because automotive plastic trims and stamped sheet-metal panels have thicknesses far smaller than their overall dimensions, modeling them with 3D solid elements is computationally expensive. Using ANSA's mid-surfacing tools, accurate middle planes were extracted between opposing faces of thin-walled components.</p>
+                    <p>Every fillet, curved transition, and mounting boss was surfaced to match the parent CAD geometry, establishing a clean topological foundation for shell finite element discretization.</p>
+                </div>
+
+                <!-- Story Block 3: Image Left, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-left">
+                        <img src="fig15-mesh-quality.jpg" alt="Improved Quadrilateral Mesh Quality in ANSA">
+                        <figcaption>Fig. 3 — Optimized quad-dominant mesh (162 quads vs. 13 trias).</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 03 • Mesh Generation &amp; Quality Optimization</span>
+                    <h3>Quad-Dominant Refinement &amp; Node Adjustment</h3>
+                    <p>Dividing mid-surfaces into finite elements required balancing geometric fidelity against strict solver quality criteria such as aspect ratio, skewness, warping, and Jacobian limits. Rather than relying on automated meshing alone, node positions were manually adjusted and element flow was reconstructed around cutouts and bolt holes.</p>
+                    <p>By systematically eliminating poorly shaped elements and converting unnecessary triangles into regular quadrilaterals, the refined mesh achieved clean element connectivity without compromising computational efficiency.</p>
+                </div>
+
+                <!-- Story Block 4: Image Right, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-right">
+                        <img src="fig10-thickness.jpg" alt="Color-Coded Thickness Assignment in ANSA">
+                        <figcaption>Fig. 4 — PID color-coded variable shell thickness assignment.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 04 • Property &amp; Thickness Definition</span>
+                    <h3>Mapping Physical Cross-Sections to Shell PIDs</h3>
+                    <p>A shell mesh carries no physical stiffness until accurate thickness values and material properties are assigned. Across components with varying wall thicknesses—such as the Instrument Panel Center Air Vent Bezel—distinct Property IDs (PIDs) were defined and verified visually using thickness color-mapping in ANSA.</p>
+                    <p>Cross-checking each region ensured that localized reinforcements, ribs, and nominal walls accurately mirrored the physical part's structural behavior.</p>
+                </div>
+
+                <!-- Story Block 5: Image Left, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-left">
+                        <img src="fig12-suv-door.jpg" alt="Fully Meshed SUV Rear Door Assembly with Connections">
+                        <figcaption>Fig. 5 — Meshed SUV rear door assembly (97,182 shell elements).</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 05 • Assembly &amp; Connections</span>
+                    <h3>Full-Scale SUV Rear Door Panel Integration</h3>
+                    <p>Scaling up from individual interior trims to a road-legal passenger SUV rear door assembly involved meshing multiple interacting sub-components totaling over 97,000 shell elements and defining structural connections between them in ANSA.</p>
+                    <p>Properly modeling spot welds, seam lines, and boundary constraints ensured realistic load transfer across the inner and outer door panels during impact simulations.</p>
+                </div>
+
+                <!-- Story Block 6: Image Right, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-right">
+                        <img src="fig13-abaqus-bumper.jpg" alt="ABAQUS Displacement Contour Simulation on Car Bumper">
+                        <figcaption>Fig. 6 — Displacement contour plot of a rear bumper assembly in ABAQUS.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 06 • Structural Simulation &amp; Crash Correlation</span>
+                    <h3>ABAQUS Solver Analysis &amp; Physical Test Validation</h3>
+                    <p>In the analysis phase, prepared finite element models—including a road-legal SUV rear bumper assembly—were evaluated in ABAQUS/Standard under defined loading and boundary conditions to inspect displacement contours and structural response.</p>
+                    <p>Alongside solver runs, exposure to live Child Restraint System (CRS) crash testing demonstrated how engineers compare simulation output curves against physical test instrumentation to correlate and calibrate numerical models.</p>
+                </div>
+
+                <!-- Footer Action: Compact Button to Open Full Report in New Tab -->
+                <footer class="article-footer">
                     <a href="EchelonCAE_report_ekansh.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn">
                         <i class="fa-regular fa-file-pdf"></i> View Full Internship Report (PDF)
                     </a>
-                </div>
-            </div>
+                </footer>
+            </article>
         </div>
-    </div>
+    </section>
 
     <!-- Contact -->
     <div id="contact">
