@@ -15,6 +15,7 @@ a{
     text-decoration: none;
     color: inherit;
 }
+
 #header {
     display: flex;
     width: 100%;
@@ -25,16 +26,15 @@ a{
     border-bottom: 1px solid #ffffff5c;
     z-index: 99;
     background-color: #080808c8;
-    /* Enable scrolling */
-    max-height: 3rem;  /* Adjust as needed */
-    overflow-y: auto;  /* Scroll vertically */
+    max-height: 3rem;
+    overflow: hidden;
 }
 
 .containerHero{
     display: flex;
-    align-items:center ;
+    align-items: center;
     justify-content: center;  
-    height: 100vh;
+    min-height: 100vh;
 }
 
 nav{
@@ -42,15 +42,19 @@ nav{
     justify-content: space-between;
     flex-wrap: wrap;
     text-align: center;
+}
 
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 nav ul li{
     display: inline-block;
     list-style: none;
-    margin: 10px 20px;
+    margin: 10px 18px;
 }
-
 
 nav ul li a{
     color: #fff;
@@ -59,7 +63,7 @@ nav ul li a{
 }
 
 nav ul li a:hover{
-    width: 100%;
+    color: #ababab;
 }
 
 .header-text{
@@ -70,12 +74,10 @@ nav ul li a:hover{
     gap: 2rem;
 }
 
-
 .header-text h1{
     font-size: 3.5rem;
     margin-bottom: 0px;
-    font-family: 'Roboto',sans-serif
-    
+    font-family: 'Roboto', sans-serif;
 }
 
 .header-text p{
@@ -85,7 +87,6 @@ nav ul li a:hover{
     font-family: 'Source Sans Pro', sans-serif;
 }
 
-
 .imgAbout{
     max-width: 15rem;
     height: 15rem;
@@ -93,8 +94,7 @@ nav ul li a:hover{
     border-radius: 70%;
 }
 
-
-/*about*/
+/* About */
 .about{
     padding: 80px;
     color: #ff004f;
@@ -105,6 +105,165 @@ nav ul li a:hover{
     flex-direction: column;
 }
 
+/* Editorial / Newspaper Projects Layout */
+#projects {
+    padding: 5rem 4rem;
+    background: #080808;
+    color: #fff;
+}
+
+.editorial-wrapper {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+#projects .sub-title {
+    font-size: 2.5rem;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 2rem;
+}
+
+.newspaper-article {
+    border-top: 2px solid rgba(255, 255, 255, 0.35);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.35);
+    padding: 2rem 0;
+}
+
+.article-masthead {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.25rem;
+}
+
+.article-dateline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #ababab;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.article-headline {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2.1rem;
+    line-height: 1.2;
+    margin-bottom: 0.85rem;
+    color: #ffffff;
+}
+
+.article-lead {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 1.12rem;
+    line-height: 1.65;
+    color: #d4d4d4;
+}
+
+.editorial-block {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.editorial-block:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0.5rem;
+    padding-bottom: 1rem;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.editorial-figure {
+    width: 340px;
+    max-width: 45%;
+    margin-bottom: 0.75rem;
+}
+
+.editorial-figure.float-left {
+    float: left;
+    margin-right: 1.75rem;
+}
+
+.editorial-figure.float-right {
+    float: right;
+    margin-left: 1.75rem;
+}
+
+.editorial-figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+.editorial-figure figcaption {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #9e9e9e;
+    margin-top: 0.45rem;
+    line-height: 1.4;
+}
+
+.stage-kicker {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #878787;
+    margin-bottom: 0.35rem;
+}
+
+.editorial-block h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+    color: #fff;
+}
+
+.editorial-block p {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 1.02rem;
+    line-height: 1.72;
+    color: #dcdcdc;
+    margin-bottom: 0.9rem;
+    text-align: justify;
+}
+
+.article-footer {
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.doc-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 4px;
+    background: #181818;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #fff;
+    font-size: 0.92rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.doc-btn:hover {
+    background: #2c2c2c;
+    transform: translateY(-2px);
+}
+
+/* Contact */
 .row{
     display: flex;
     justify-content: space-evenly;
@@ -112,16 +271,14 @@ nav ul li a:hover{
     align-items: center;
     padding: 1rem 4rem;
     margin-bottom: 2rem;
-
 }
-
 
 .contact-left{
     flex-basis: 35%;
 }
+
 .contact-right{
     flex-basis: 500%;
-    
 }
 
 .contact-left p {
@@ -144,12 +301,10 @@ nav ul li a:hover{
 
 .social-icons a{
     color: #ababab;
-
     text-decoration: none;
     font-size: 30px;
     margin-right: 15px;
 }
-
 
 .btn.btn2{
     display: inline-block;
@@ -161,5 +316,33 @@ nav ul li a:hover{
     display: flex;
     align-items: center;
     justify-content: center;
+}
 
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .header-text {
+        flex-direction: column;
+        padding: 5rem 1.5rem 2rem;
+        text-align: center;
+    }
+    .header-text p {
+        width: 100%;
+    }
+    #projects {
+        padding: 4rem 1.5rem;
+    }
+    .editorial-figure,
+    .editorial-figure.float-left,
+    .editorial-figure.float-right {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 1rem 0;
+    }
+    .editorial-block p {
+        text-align: left;
+    }
+    .row {
+        padding: 1rem 1.5rem;
+    }
 }
