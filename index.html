@@ -83,174 +83,29 @@
             opacity: 0.85;
             margin: 0;
         }
-        .report-viewer-section {
-            margin-top: 34px;
-            padding-top: 24px;
+        .report-link-wrap {
+            margin-top: 26px;
+            padding-top: 20px;
             border-top: 1px solid rgba(255, 255, 255, 0.12);
-        }
-        .report-viewer-header {
             display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 16px;
-        }
-        .report-viewer-header h3 {
-            margin: 0;
-            font-size: 1.2rem;
+            justify-content: flex-start;
         }
         .doc-btn {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 9px 16px;
+            padding: 10px 18px;
             border-radius: 6px;
             border: 1px solid rgba(255, 255, 255, 0.25);
             color: inherit;
             text-decoration: none;
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             transition: background 0.2s ease, transform 0.2s ease;
         }
         .doc-btn:hover {
             background: rgba(255, 255, 255, 0.12);
             transform: translateY(-2px);
         }
-        .pdf-embed {
-            width: 100%;
-            height: 620px;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            border-radius: 8px;
-            background: #1a1a1a;
-        }
     </style>
 </head>
 <body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <ul>
-                    <li><a href="#landing">Home</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="CV_Ekansh.pdf">Resume</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </div>
-
-    <div class="containerHero" id="landing">
-        <div class="header-text">
-            <div class="containerAboutText">
-                <h1 class="titleHero">Greetings<br> This is Ekansh</h1><br>
-                <p>I am a Pre-Final year student at VIT Vellore. I am a student, tech geek and a gearhead. My love towards technology and automobiles is what helps me to see another sunrise.</p>
-            </div>
-            <img src="final3.jpg" alt="Avatar" class="imgAbout">
-        </div> 
-    </div>
-
-    <!-- Projects & Internship Showcase -->
-    <div id="projects">
-        <div class="container">
-            <h1 class="sub-title">Projects &amp; Experience</h1>
-
-            <!-- Featured Internship Showcase: Echelon CAE Services -->
-            <div class="showcase-card">
-                <div class="showcase-header">
-                    <span class="showcase-tag">Industrial Internship • Echelon CAE Services Pvt. Ltd. (May – June 2026)</span>
-                    <h2>Automotive CAE Pre-Processing &amp; Crash Analysis</h2>
-                    <p>Completed a 25-day industrial internship focused on Finite Element Analysis (FEA) workflows for automotive structures using <strong>ANSA</strong>, <strong>ABAQUS</strong>, <strong>LS-DYNA</strong>, and <strong>HyperMesh</strong>. Worked independently on CAD cleanup, mid-surface extraction, shell meshing, thickness assignment, assembly connections, and crash-test correlation.</p>
-                </div>
-
-                <!-- Step-by-Step Visual Breakdown from Report -->
-                <div class="workflow-grid">
-
-                    <!-- Image 1: CAD Cleanup (Figure 2) -->
-                    <div class="step-card">
-                        <img src="fig2-cad-cleanup.jpg" alt="CAD Cleanup of B-Pillar Interior Trim Panel in ANSA">
-                        <span class="step-badge">Stage 1 • CAD Geometry Cleanup (Fig. 2)</span>
-                        <h3>B-Pillar Interior Trim Panel</h3>
-                        <p>Cleaned raw CAD geometry in ANSA for a right-hand B-Pillar interior trim panel—preserving repeating rib networks for rigidity and clip-mount tower structures prior to shell modeling.</p>
-                    </div>
-
-                    <!-- Image 2: Mid-Surfacing (Figure 5) -->
-                    <div class="step-card">
-                        <img src="fig5-midsurface.jpg" alt="Mid-Surface Extraction in ANSA">
-                        <span class="step-badge">Stage 2 • Mid-Surface Extraction (Fig. 5)</span>
-                        <h3>Thin-Walled Shell Representation</h3>
-                        <p>Extracted accurate mid-surfaces across complex curved faces and locator towers so thin-walled automotive trim components could be represented efficiently as 2D shell elements.</p>
-                    </div>
-
-                    <!-- Image 3: Mesh Quality Optimization (Figure 15) -->
-                    <div class="step-card">
-                        <img src="fig15-mesh-quality.jpg" alt="Improved Quadrilateral Mesh Quality in ANSA">
-                        <span class="step-badge">Stage 3 • Mesh Optimization (Fig. 15)</span>
-                        <h3>Quad-Dominant Mesh Refinement</h3>
-                        <p>Refined node positioning and element connectivity around bolt holes and cutouts to minimize triangular elements (162 quads vs. 13 trias) and eliminate quality failures.</p>
-                    </div>
-
-                    <!-- Image 4: Thickness Assignment (Figure 10) -->
-                    <div class="step-card">
-                        <img src="fig10-thickness.jpg" alt="Color-Coded Thickness Assignment in ANSA">
-                        <span class="step-badge">Stage 4 • Property Definition (Fig. 10)</span>
-                        <h3>Variable Shell Thickness Assignment</h3>
-                        <p>Assigned and verified component thickness properties across varying cross-sections of the Center Air Vent Bezel (color-coded by PID thickness) to match physical part stiffness.</p>
-                    </div>
-
-                    <!-- Image 5: Full SUV Door Assembly (Figure 12) -->
-                    <div class="step-card">
-                        <img src="fig12-suv-door.jpg" alt="Fully Meshed SUV Rear Door Assembly with Connections">
-                        <span class="step-badge">Stage 5 • Assembly &amp; Connections (Fig. 12)</span>
-                        <h3>SUV Rear Door Panel Assembly</h3>
-                        <p>Meshed a road-legal passenger SUV door assembly (97,182 shell elements) and defined structural connections between sub-components in ANSA for crashworthiness evaluation.</p>
-                    </div>
-
-                    <!-- Image 6: ABAQUS Bumper Simulation (Figure 13) -->
-                    <div class="step-card">
-                        <img src="fig13-abaqus-bumper.jpg" alt="ABAQUS Displacement Contour Simulation on Car Bumper">
-                        <span class="step-badge">Stage 6 • Structural Simulation (Fig. 13)</span>
-                        <h3>Rear Bumper Analysis on ABAQUS</h3>
-                        <p>Ran structural displacement analysis on a road-legal SUV rear bumper assembly in ABAQUS/Standard and correlated solver output graphs with physical Child Restraint System (CRS) crash tests.</p>
-                    </div>
-
-                </div>
-
-                <!-- Full PDF Report Viewer -->
-                <div class="report-viewer-section">
-                    <div class="report-viewer-header">
-                        <h3><i class="fa-regular fa-file-pdf"></i> Full Industrial Internship Report (33 Pages)</h3>
-                        <a href="EchelonCAE_report_ekansh.pdf" target="_blank" download class="doc-btn">
-                            <i class="fa-solid fa-download"></i> Open / Download Full PDF
-                        </a>
-                    </div>
-                    <iframe class="pdf-embed" src="EchelonCAE_report_ekansh.pdf" title="Echelon CAE Industrial Internship Report">
-                        <p>Your browser does not support inline PDF viewing. <a href="EchelonCAE_report_ekansh.pdf" target="_blank">Click here to download the report.</a></p>
-                    </iframe>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
-    <!-- Contact -->
-    <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact</h1>
-                    <p><i class="fa-regular fa-envelope"></i> connectekanshgupta@gmail.com</p>
-                    <p><i class="fa-solid fa-phone"></i> +91-8810389744</p>
-                    <div class="social-icons">
-                        <a href="https://x.com/ekanshwashere" target="_blank">
-                            <i class="fa-brands fa-twitter"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/ekansh-gupta-9b2639313/" target="_blank">
-                            <i class="fa-brands fa-linkedin"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</body>
-</html>
