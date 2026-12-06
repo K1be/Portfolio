@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
@@ -6,12 +6,13 @@
     scroll-behavior: smooth;
 }
 
-body{
+body {
     background: #080808;
     color: #fff;
+    overflow-x: hidden;
 }
 
-a{
+a {
     text-decoration: none;
     color: inherit;
 }
@@ -20,87 +21,93 @@ a{
     display: flex;
     width: 100%;
     position: fixed;
-    height: 3rem;
+    top: 0;
+    left: 0;
+    height: 3.2rem;
     justify-content: center;
     align-items: center;
     border-bottom: 1px solid #ffffff5c;
     z-index: 99;
-    background-color: #080808c8;
-    max-height: 3rem;
-    overflow: hidden;
+    background-color: #080808e6;
+    backdrop-filter: blur(6px);
 }
 
-.containerHero{
+.containerHero {
     display: flex;
     align-items: center;
-    justify-content: center;  
+    justify-content: center;
     min-height: 100vh;
+    padding-top: 3.2rem;
 }
 
-nav{
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
+nav {
+    width: 100%;
     text-align: center;
 }
 
-nav ul{
+nav ul {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-nav ul li{
+nav ul li {
     display: inline-block;
     list-style: none;
-    margin: 10px 18px;
+    margin: 0 18px;
 }
 
-nav ul li a{
+nav ul li a {
     color: #fff;
     text-decoration: none;
     font-size: 18px;
+    padding: 6px 2px;
 }
 
-nav ul li a:hover{
+nav ul li a:hover {
     color: #ababab;
 }
 
-.header-text{
+.header-text {
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 4rem;
-    gap: 2rem;
+    gap: 2.5rem;
 }
 
-.header-text h1{
+.header-text h1 {
     font-size: 3.5rem;
-    margin-bottom: 0px;
+    margin-bottom: 0;
     font-family: 'Roboto', sans-serif;
+    line-height: 1.15;
 }
 
-.header-text p{
+.header-text p {
     font-size: 20px;
     margin-top: 10px;
-    width: 30rem;
+    max-width: 30rem;
+    width: 100%;
+    line-height: 1.6;
     font-family: 'Source Sans Pro', sans-serif;
+    color: #dcdcdc;
 }
 
-.imgAbout{
+.imgAbout {
     max-width: 15rem;
     height: 15rem;
     width: 100%;
-    border-radius: 70%;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
 /* About */
-.about{
+.about {
     padding: 80px;
     color: #ff004f;
 }
 
-.containerAboutText{
+.containerAboutText {
     display: flex;
     flex-direction: column;
 }
@@ -152,7 +159,7 @@ nav ul li a:hover{
 .article-headline {
     font-family: 'Roboto', sans-serif;
     font-size: 2.1rem;
-    line-height: 1.2;
+    line-height: 1.25;
     margin-bottom: 0.85rem;
     color: #ffffff;
 }
@@ -248,13 +255,14 @@ nav ul li a:hover{
 .doc-btn {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
-    padding: 10px 18px;
+    padding: 12px 20px;
     border-radius: 4px;
     background: #181818;
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: #fff;
-    font-size: 0.92rem;
+    font-size: 0.95rem;
     transition: background 0.2s ease, transform 0.2s ease;
 }
 
@@ -264,50 +272,50 @@ nav ul li a:hover{
 }
 
 /* Contact */
-.row{
+.row {
     display: flex;
     justify-content: space-evenly;
     flex-wrap: wrap;
     align-items: center;
-    padding: 1rem 4rem;
+    padding: 2rem 4rem;
     margin-bottom: 2rem;
 }
 
-.contact-left{
+.contact-left {
     flex-basis: 35%;
 }
 
-.contact-right{
-    flex-basis: 500%;
+.contact-right {
+    flex-basis: 50%;
 }
 
 .contact-left p {
-    margin-top: 30px;
+    margin-top: 24px;
     display: flex;
     align-items: center;
+    word-break: break-word;
 }
 
 .contact-left p i {
     color: #878787;
     margin-right: 15px;
-    font-size: 25px;
-    display: inline-block;
-    vertical-align: middle;
+    font-size: 22px;
+    flex-shrink: 0;
 }
 
-.social-icons{
-    margin-top: 30px;
+.social-icons {
+    margin-top: 28px;
 }
 
-.social-icons a{
+.social-icons a {
     color: #ababab;
     text-decoration: none;
     font-size: 30px;
-    margin-right: 15px;
+    margin-right: 18px;
+    display: inline-block;
 }
 
-.btn.btn2{
-    display: inline-block;
+.btn.btn2 {
     background: #878787;
     width: 10rem;
     height: 3rem;
@@ -318,19 +326,60 @@ nav ul li a:hover{
     justify-content: center;
 }
 
-/* Responsive Adjustments */
+/* Tablet & Mobile Screens (768px and below) */
 @media (max-width: 768px) {
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
     .header-text {
-        flex-direction: column;
-        padding: 5rem 1.5rem 2rem;
+        flex-direction: column-reverse;
+        padding: 2.5rem 1.5rem;
+        gap: 1.5rem;
         text-align: center;
     }
+
+    .header-text h1 {
+        font-size: 2.3rem;
+    }
+
     .header-text p {
-        width: 100%;
+        font-size: 16px;
+        max-width: 100%;
     }
+
+    .imgAbout {
+        max-width: 11rem;
+        height: 11rem;
+    }
+
     #projects {
-        padding: 4rem 1.5rem;
+        padding: 3.5rem 1.25rem;
     }
+
+    #projects .sub-title {
+        font-size: 1.9rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .article-dateline {
+        flex-direction: column;
+        gap: 0.25rem;
+        font-size: 0.72rem;
+    }
+
+    .article-headline {
+        font-size: 1.55rem;
+    }
+
+    .article-lead {
+        font-size: 1rem;
+    }
+
     .editorial-figure,
     .editorial-figure.float-left,
     .editorial-figure.float-right {
@@ -339,10 +388,49 @@ nav ul li a:hover{
         max-width: 100%;
         margin: 0 0 1rem 0;
     }
+
+    .editorial-block h3 {
+        font-size: 1.2rem;
+    }
+
     .editorial-block p {
+        font-size: 0.96rem;
         text-align: left;
     }
+
+    .doc-btn {
+        width: 100%;
+    }
+
     .row {
-        padding: 1rem 1.5rem;
+        padding: 2rem 1.25rem;
+        justify-content: flex-start;
+    }
+
+    .contact-left {
+        flex-basis: 100%;
+    }
+
+    .contact-left .sub-title {
+        font-size: 1.9rem;
+    }
+
+    .contact-left p {
+        font-size: 15px;
+    }
+}
+
+/* Extra-Small Phones (380px and below) */
+@media (max-width: 380px) {
+    nav ul li {
+        margin: 0 7px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .header-text h1 {
+        font-size: 2rem;
     }
 }
