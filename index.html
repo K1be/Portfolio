@@ -38,4 +38,119 @@
         <div class="editorial-wrapper">
             <h1 class="sub-title">Projects &amp; Experience</h1>
 
-            <article class
+            <article class="newspaper-article">
+                <!-- Newspaper Masthead / Headline -->
+                <header class="article-masthead">
+                    <div class="article-dateline">
+                        <span>Industrial Internship</span>
+                        <span>Echelon CAE Services Pvt. Ltd. • Pune</span>
+                        <span>May – June 2026</span>
+                    </div>
+                    <h2 class="article-headline">Automotive CAE Pre-Processing &amp; Crash Analysis</h2>
+                    <p class="article-lead">Completed a 25-day industrial internship focused on Finite Element Analysis (FEA) workflows for passenger vehicle structures using <strong>ANSA</strong>, <strong>ABAQUS</strong>, <strong>LS-DYNA</strong>, and <strong>HyperMesh</strong>—progressing from raw CAD geometry cleanup and mid-surface extraction to quad-dominant shell meshing, assembly connections, and crash-test correlation.</p>
+                </header>
+
+                <!-- Story Block 1: Image Left, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-left">
+                        <img src="fig2-cad-cleanup.jpg" alt="CAD Cleanup of B-Pillar Interior Trim Panel in ANSA">
+                        <figcaption>Fig. 1 — B-Pillar Interior Trim Panel CAD cleanup in ANSA.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 01 • CAD Geometry Cleanup</span>
+                    <h3>Preparing Complex Interior Trim Geometries</h3>
+                    <p>The pre-processing workflow began with inspecting and repairing raw automotive CAD models in ANSA to ensure watertight surfaces prior to shell modeling. Working on components such as the right-hand B-Pillar interior trim panel and center air vent bezel, topological inconsistencies, free edges, and duplicate faces were resolved while carefully preserving structural features.</p>
+                    <p>Particular attention was given to retaining the repeating rib networks that provide bending rigidity and the tower structures housing locator clips that anchor the trim firmly to the vehicle skeleton.</p>
+                </div>
+
+                <!-- Story Block 2: Image Right, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-right">
+                        <img src="fig5-midsurface.jpg" alt="Mid-Surface Extraction in ANSA">
+                        <figcaption>Fig. 2 — Mid-surface extraction across curved faces and locator towers.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 02 • Mid-Surface Extraction</span>
+                    <h3>Representing Thin-Walled Structures as 2D Shells</h3>
+                    <p>Because automotive plastic trims and stamped sheet-metal panels have thicknesses far smaller than their overall dimensions, modeling them with 3D solid elements is computationally expensive. Using ANSA's mid-surfacing tools, accurate middle planes were extracted between opposing faces of thin-walled components.</p>
+                    <p>Every fillet, curved transition, and mounting boss was surfaced to match the parent CAD geometry, establishing a clean topological foundation for shell finite element discretization.</p>
+                </div>
+
+                <!-- Story Block 3: Image Left, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-left">
+                        <img src="fig15-mesh-quality.jpg" alt="Improved Quadrilateral Mesh Quality in ANSA">
+                        <figcaption>Fig. 3 — Optimized quad-dominant mesh (162 quads vs. 13 trias).</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 03 • Mesh Generation &amp; Quality Optimization</span>
+                    <h3>Quad-Dominant Refinement &amp; Node Adjustment</h3>
+                    <p>Dividing mid-surfaces into finite elements required balancing geometric fidelity against strict solver quality criteria such as aspect ratio, skewness, warping, and Jacobian limits. Rather than relying on automated meshing alone, node positions were manually adjusted and element flow was reconstructed around cutouts and bolt holes.</p>
+                    <p>By systematically eliminating poorly shaped elements and converting unnecessary triangles into regular quadrilaterals, the refined mesh achieved clean element connectivity without compromising computational efficiency.</p>
+                </div>
+
+                <!-- Story Block 4: Image Right, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-right">
+                        <img src="fig10-thickness.jpg" alt="Color-Coded Thickness Assignment in ANSA">
+                        <figcaption>Fig. 4 — PID color-coded variable shell thickness assignment.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 04 • Property &amp; Thickness Definition</span>
+                    <h3>Mapping Physical Cross-Sections to Shell PIDs</h3>
+                    <p>A shell mesh carries no physical stiffness until accurate thickness values and material properties are assigned. Across components with varying wall thicknesses—such as the Instrument Panel Center Air Vent Bezel—distinct Property IDs (PIDs) were defined and verified visually using thickness color-mapping in ANSA.</p>
+                    <p>Cross-checking each region ensured that localized reinforcements, ribs, and nominal walls accurately mirrored the physical part's structural behavior.</p>
+                </div>
+
+                <!-- Story Block 5: Image Left, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-left">
+                        <img src="fig12-suv-door.jpg" alt="Fully Meshed SUV Rear Door Assembly with Connections">
+                        <figcaption>Fig. 5 — Meshed SUV rear door assembly (97,182 shell elements).</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 05 • Assembly &amp; Connections</span>
+                    <h3>Full-Scale SUV Rear Door Panel Integration</h3>
+                    <p>Scaling up from individual interior trims to a road-legal passenger SUV rear door assembly involved meshing multiple interacting sub-components totaling over 97,000 shell elements and defining structural connections between them in ANSA.</p>
+                    <p>Properly modeling spot welds, seam lines, and boundary constraints ensured realistic load transfer across the inner and outer door panels during impact simulations.</p>
+                </div>
+
+                <!-- Story Block 6: Image Right, Text Wraps Around -->
+                <div class="editorial-block clearfix">
+                    <figure class="editorial-figure float-right">
+                        <img src="fig13-abaqus-bumper.jpg" alt="ABAQUS Displacement Contour Simulation on Car Bumper">
+                        <figcaption>Fig. 6 — Displacement contour plot of a rear bumper assembly in ABAQUS.</figcaption>
+                    </figure>
+                    <span class="stage-kicker">Stage 06 • Structural Simulation &amp; Crash Correlation</span>
+                    <h3>ABAQUS Solver Analysis &amp; Physical Test Validation</h3>
+                    <p>In the analysis phase, prepared finite element models—including a road-legal SUV rear bumper assembly—were evaluated in ABAQUS/Standard under defined loading and boundary conditions to inspect displacement contours and structural response.</p>
+                    <p>Alongside solver runs, exposure to live Child Restraint System (CRS) crash testing demonstrated how engineers compare simulation output curves against physical test instrumentation to correlate and calibrate numerical models.</p>
+                </div>
+
+                <!-- Footer Action: Compact Button to Open Full Report in New Tab -->
+                <footer class="article-footer">
+                    <a href="EchelonCAE_report_ekansh.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fa-regular fa-file-pdf"></i> View Full Internship Report (PDF)
+                    </a>
+                </footer>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact</h1>
+                    <p><i class="fa-regular fa-envelope"></i> connectekanshgupta@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +91-8810389744</p>
+                    <div class="social-icons">
+                        <a href="https://x.com/ekanshwashere" target="_blank">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ekansh-gupta-9b2639313/" target="_blank">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
